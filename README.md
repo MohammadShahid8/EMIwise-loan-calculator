@@ -7,7 +7,7 @@ A modern and responsive Loan EMI Calculator built with React and JavaScript.
 
 Here is a preview of the Loan EMI Calculator:
 
-![Loan EMI Calculator Preview](screenshots/emi-calculator.png)
+![Loan EMI Calculator Preview](loan-emi-calculatorscreenshots/emi-calculator.png)
 ![Loan EMI Calculator Preview](screenshots/emi-calculator2.png)
 
 
