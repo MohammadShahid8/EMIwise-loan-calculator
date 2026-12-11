@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EMIwise - Loan EMI Calculator
 
 A modern and responsive Loan EMI Calculator built with React and JavaScript.
