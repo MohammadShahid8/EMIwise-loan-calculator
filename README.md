@@ -64,6 +64,4 @@ EMI = P / n
 ## Project Purpose
 
 This project was developed as a loan EMI calculator assignment to demonstrate React fundamentals, JavaScript calculations, input validation, and responsive UI development.
-=======
 
->>>>>>> 5e06bb3ce5197c67601ef781b9aac6cdc1af76df
